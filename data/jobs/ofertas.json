@@ -1,5 +1,65 @@
 [
  {
+  "id": "workday-64dbc58c6b1a",
+  "fuente": "workday",
+  "empresa": "Coca-Cola",
+  "puesto": "CPS AR Laboratory Intern",
+  "link": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Argentina---Buenos-Aires/CPS-AR-Laboratory-Intern_R-149602",
+  "ubicacion": "Argentina - Buenos Aires",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted 2 Days Ago",
+  "puntaje": 30,
+  "motivos": [
+   "título relacionado",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "operaciones",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-03"
+ },
+ {
+  "id": "workday-c4c48ffed1c0",
+  "fuente": "workday",
+  "empresa": "Johnson & Johnson",
+  "puesto": "Programa de Internship Legal 2027 – Buenos Aires, Argentina (eic)",
+  "link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Buenos-Aires-Argentina/Programa-de-Internship-Legal-2027---Buenos-Aires--Argentina--eic--_R-114143",
+  "ubicacion": "Buenos Aires, Argentina",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted Yesterday",
+  "puntaje": 30,
+  "motivos": [
+   "título relacionado",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "operaciones",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-03"
+ },
+ {
+  "id": "workday-3e6b91734118",
+  "fuente": "workday",
+  "empresa": "Johnson & Johnson",
+  "puesto": "Programa de Internship Legal 2027 – Buenos Aires, Argentina (eic)",
+  "link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Buenos-Aires-Argentina/Programa-de-Internship-Legal-2027---Buenos-Aires--Argentina--eic--_R-114134",
+  "ubicacion": "Buenos Aires, Argentina",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted 2 Days Ago",
+  "puntaje": 30,
+  "motivos": [
+   "título relacionado",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "operaciones",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-03"
+ },
+ {
   "id": "workday-fbad2de486c6",
   "fuente": "workday",
   "empresa": "Kimberly-Clark",

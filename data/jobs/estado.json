@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-08T21:57:54+00:00",
+ "fecha": "2026-12-10T00:57:40+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -7,11 +7,11 @@
   },
   "remotive": {
    "ok": true,
-   "encontradas": 108
+   "encontradas": 96
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 5
+   "encontradas": 2
   },
   "workday:Givaudan": {
    "ok": false,
@@ -22,28 +22,28 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Kimberly-Clark": {
-   "ok": true,
-   "encontradas": 4
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Coca-Cola": {
-   "ok": true,
-   "encontradas": 1
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Johnson & Johnson": {
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Pfizer": {
-   "ok": true,
-   "encontradas": 12
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Salesforce": {
    "ok": true,
    "encontradas": 18
   },
   "workday:Mastercard": {
-   "ok": true,
-   "encontradas": 4
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "eightfold:Mercado Libre": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 152,
+ "crudas": 116,
  "nuevas": 0,
  "total": 189
 }

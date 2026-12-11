@@ -1,5 +1,45 @@
 [
  {
+  "id": "workday-a8b7b5fba3a9",
+  "fuente": "workday",
+  "empresa": "Kimberly-Clark",
+  "puesto": "Pasante Planta San Luis",
+  "link": "https://kimberlyclark.wd1.myworkdayjobs.com/GLOBAL/job/Argentina--San-Luis/Pasante-Planta-San-Luis_888537",
+  "ubicacion": "Argentina- San Luis",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted Yesterday",
+  "puntaje": 30,
+  "motivos": [
+   "título relacionado",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "operaciones",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-11"
+ },
+ {
+  "id": "workday-36495abd19e6",
+  "fuente": "workday",
+  "empresa": "Johnson & Johnson",
+  "puesto": "Electrophysiology Clinical Specialty Internship Program – Buenos Aires, Argentina (eic)",
+  "link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Buenos-Aires-Argentina/Healthcare-Technology-Internship-Program-2027---Buenos-Aires--Argentina--eic-_R-093406",
+  "ubicacion": "Buenos Aires, Argentina",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted 30+ Days Ago",
+  "puntaje": 30,
+  "motivos": [
+   "título relacionado",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "operaciones",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-11"
+ },
+ {
   "id": "workday-64dbc58c6b1a",
   "fuente": "workday",
   "empresa": "Coca-Cola",

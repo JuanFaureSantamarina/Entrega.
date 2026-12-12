@@ -1,5 +1,25 @@
 [
  {
+  "id": "workday-cca7580dc2d2",
+  "fuente": "workday",
+  "empresa": "Mondelez",
+  "puesto": "Accounts Payable Analyst",
+  "link": "https://mdlz.wd3.myworkdayjobs.com/External/job/Thames-Argentina/Accounts-Payable-Analyst_R-184208",
+  "ubicacion": "Thames, Argentina",
+  "modalidad": "",
+  "descripcion": "",
+  "publicada": "Posted Today",
+  "puntaje": 55,
+  "motivos": [
+   "título: accounts payable",
+   "empresa objetivo",
+   "modalidad a confirmar"
+  ],
+  "nicho": "administracion",
+  "mercado": "argentina",
+  "fecha_encontrada": "2026-12-12"
+ },
+ {
   "id": "workday-a8b7b5fba3a9",
   "fuente": "workday",
   "empresa": "Kimberly-Clark",
@@ -3530,25 +3550,5 @@
   "nicho": "administracion",
   "mercado": "argentina",
   "fecha_encontrada": "2026-10-29"
- },
- {
-  "id": "workday-b10da75886e1",
-  "fuente": "workday",
-  "empresa": "Pfizer",
-  "puesto": "Pasante - Marketing Vacunas",
-  "link": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Buenos-Aires/Pasante---Marketing-Vacunas_4966369",
-  "ubicacion": "Argentina - Buenos Aires",
-  "modalidad": "",
-  "descripcion": "",
-  "publicada": "Posted Yesterday",
-  "puntaje": 30,
-  "motivos": [
-   "título relacionado",
-   "empresa objetivo",
-   "modalidad a confirmar"
-  ],
-  "nicho": "operaciones",
-  "mercado": "argentina",
-  "fecha_encontrada": "2026-10-27"
  }
 ]

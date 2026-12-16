@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-15T07:44:33+00:00",
+ "fecha": "2026-12-16T04:46:43+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -18,20 +18,20 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Mondelez": {
-   "ok": true,
-   "encontradas": 5
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Kimberly-Clark": {
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Coca-Cola": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "encontradas": 2
   },
   "workday:Johnson & Johnson": {
-   "ok": true,
-   "encontradas": 5
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Pfizer": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 110,
+ "crudas": 102,
  "nuevas": 0,
  "total": 164
 }

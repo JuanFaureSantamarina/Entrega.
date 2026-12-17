@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16T19:57:15+00:00",
+ "fecha": "2026-12-17T16:40:19+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -11,15 +11,15 @@
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 5
+   "encontradas": 1
   },
   "workday:Givaudan": {
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Mondelez": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "encontradas": 5
   },
   "workday:Kimberly-Clark": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 109,
+ "crudas": 110,
  "nuevas": 0,
  "total": 164
 }

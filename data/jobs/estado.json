@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-18T16:21:10+00:00",
+ "fecha": "2026-12-21T19:50:50+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -7,7 +7,7 @@
   },
   "remotive": {
    "ok": true,
-   "encontradas": 84
+   "encontradas": 96
   },
   "himalayas": {
    "ok": true,
@@ -35,11 +35,11 @@
   },
   "workday:Pfizer": {
    "ok": true,
-   "encontradas": 3
+   "encontradas": 5
   },
   "workday:Salesforce": {
    "ok": true,
-   "encontradas": 15
+   "encontradas": 16
   },
   "workday:Mastercard": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 106,
+ "crudas": 121,
  "nuevas": 0,
- "total": 163
+ "total": 98
 }

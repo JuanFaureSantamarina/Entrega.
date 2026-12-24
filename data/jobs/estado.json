@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23T17:25:27+00:00",
+ "fecha": "2026-12-24T17:19:39+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -11,11 +11,11 @@
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 3
+   "encontradas": 1
   },
   "workday:Givaudan": {
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   "workday:Mondelez": {
    "ok": false,
@@ -39,7 +39,7 @@
   },
   "workday:Salesforce": {
    "ok": true,
-   "encontradas": 14
+   "encontradas": 15
   },
   "workday:Mastercard": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 113,
- "nuevas": 0,
- "total": 97
+ "crudas": 112,
+ "nuevas": 1,
+ "total": 98
 }

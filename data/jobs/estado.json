@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-28T20:52:56+00:00",
+ "fecha": "2026-12-29T18:07:38+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -11,7 +11,7 @@
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 2
+   "encontradas": 0
   },
   "workday:Givaudan": {
    "ok": false,
@@ -22,8 +22,8 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Kimberly-Clark": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "encontradas": 2
   },
   "workday:Coca-Cola": {
    "ok": false,

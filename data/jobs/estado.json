@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-29T18:07:38+00:00",
+ "fecha": "2026-12-30T17:44:33+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -11,19 +11,19 @@
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 0
+   "encontradas": 2
   },
   "workday:Givaudan": {
    "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 422: Unprocessable Entity"
   },
   "workday:Mondelez": {
    "ok": false,
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Kimberly-Clark": {
-   "ok": true,
-   "encontradas": 2
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Coca-Cola": {
    "ok": false,

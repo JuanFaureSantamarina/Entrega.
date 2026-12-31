@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-30T17:44:33+00:00",
+ "fecha": "2026-12-31T17:56:43+00:00",
  "fuentes": {
   "linkedin": {
    "ok": false,
@@ -7,11 +7,11 @@
   },
   "remotive": {
    "ok": true,
-   "encontradas": 72
+   "encontradas": 60
   },
   "himalayas": {
    "ok": true,
-   "encontradas": 2
+   "encontradas": 1
   },
   "workday:Givaudan": {
    "ok": false,
@@ -30,8 +30,8 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   "workday:Johnson & Johnson": {
-   "ok": false,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "encontradas": 5
   },
   "workday:Pfizer": {
    "ok": false,
@@ -58,7 +58,7 @@
    "encontradas": 0
   }
  },
- "crudas": 89,
+ "crudas": 81,
  "nuevas": 0,
  "total": 50
 }
